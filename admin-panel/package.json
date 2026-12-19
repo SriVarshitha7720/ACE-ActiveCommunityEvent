@@ -1,0 +1,12 @@
+{
+  "name": "ace-admin-panel",
+  "version": "1.0.0",
+  "description": "React.js Web Admin Dashboard for ACE College Platform",
+  "scripts": {
+    "start": "npx serve -s ../backend/public/admin -l 3000",
+    "open": "start http://localhost:5000/admin"
+  },
+  "keywords": ["react", "admin-panel", "ace-platform"],
+  "author": "ACE Team",
+  "license": "ISC"
+}
